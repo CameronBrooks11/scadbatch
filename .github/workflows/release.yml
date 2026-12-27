@@ -197,7 +197,7 @@ jobs:
             echo "prerelease=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: softprops/action-gh-release@v3.0.6
+      - uses: softprops/action-gh-release@v3.1.0
         with:
           prerelease: ${{ steps.kind.outputs.prerelease }}
           files: |
